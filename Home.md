@@ -1,1 +1,1 @@
-Welcome to the Chinese-STD-GB-T-7714-related-csl wiki!
+[常见问题 FAQ](https://github.com/redleafnew/Chinese-STD-GB-T-7714-related-csl/wiki/FAQ)
