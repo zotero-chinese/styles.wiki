@@ -31,11 +31,11 @@
 早前的的网页转换器（translator）抓取的学位论文类型为“博士”或“硕士”，缺失“学位论文”信息。目前这些转换器应该已经修复，建议更新转换器或者向其作者反馈问题。
 
 
-## 为何著者出版年制会现实多余的名：“Wang Y et al.”？
+## 为何著者出版年制会显示多余的名：“Wang Y et al.”？
 
-这是因为有另外一篇“Wang X et al.”的文献不能只按姓进行区分，所以需要额外添加名消除歧义。
+这是因为有另外一篇“Wang X et al.”的文献不能只按姓进行区分，所以需要额外添加名才能消除歧义。
 
-国标中没有明确规定，但是 10.2.1 节的描述“倘若只标注著者姓氏无法识别该人名时，可标注著者姓名，例如中国人、韩国人、日本人用汉字书写的姓名”体验了消歧义的原则。国外主流的著者-出版年制 APA 样式则作了详细规定，参考 参考 [Citing multiple works with three or more authors and the same date](https://apastyle.apa.org/style-grammar-guidelines/citations/basic-principles/same-year-first-author) 和 [Citing authors with the same surname](https://apastyle.apa.org/style-grammar-guidelines/citations/basic-principles/citing-authors-same-surname)。
+国标中没有明确规定，但是 10.2.1 节的描述体现了消歧义的原则：“倘若只标注著者姓氏无法识别该人名时，可标注著者姓名，例如中国人、韩国人、日本人用汉字书写的姓名”。国外的主流著者-出版年制 APA 样式则作了详细规定，参考 [Citing multiple works with three or more authors and the same date](https://apastyle.apa.org/style-grammar-guidelines/citations/basic-principles/same-year-first-author) 和 [Citing authors with the same surname](https://apastyle.apa.org/style-grammar-guidelines/citations/basic-principles/citing-authors-same-surname)。
 
 
 ## 如果设置参考文献表的默认字号？
