@@ -4,7 +4,7 @@
 
 这是因为标准的 CSL 输出时只能使用一种语言，而你用的样式可能设置了默认为中文，所以这些术语（terms，如“等”、“卷”）使用中文输出。
 
-解决方案是，选择使用了 [CSL-M 扩展功能](https://citeproc-js.readthedocs.io/en/latest/csl-m/index.html#cs-layout-extension)的样式，允许按照文献的语言输出术语。并且在文献的 `language` 字段填写 `en-US` 或者 `en-GB` 将文献的语言设置为英文（注意**不是** `English`、`eng` 或 `英文`），才能正确输出“et al.”, “vol.”。有的 CSL 样式设置了默认语言为英文，在使用时需要将中文文献的 `language` 字段设为 `zh-CN` 才能正确输出“等”、“卷”（注意**不是** `CN`、`chi` 或 `中文;`）。
+解决方案是，选择使用了 [CSL-M 扩展功能](https://citeproc-js.readthedocs.io/en/latest/csl-m/index.html#cs-layout-extension)的样式（本仓库的中文样式均开启了该功能），允许按照文献的语言输出术语；并且在文献的 `language` 字段填写 `en-US` 或者 `en-GB` 将文献的语言设置为英文（注意**不是** `English`、`eng` 或 `英文`），才能正确输出“et al.”, “vol.”。有的 CSL 样式设置了默认语言为英文，在使用时需要将中文文献的 `language` 字段设为 `zh-CN` 才能正确输出“等”、“卷”（注意**不是** `CN`、`chi` 或 `中文;`）。
 
 有的 CSL 引擎（如 pandoc）不支持 CSL-M 扩展，所以目前无法处理。
 
