@@ -33,7 +33,7 @@
 
 ## 为何著者出版年制会显示多余的名，例如“Wang Y et al.”？
 
-有的体例要求区分同姓不同名的作者以消除歧义，所以需要添加名，或者将名的缩写展开为全写，比如 `Doe -> Doe, J; Doe, R -> Doe, Jane; Doe Jack`。使用“et al.”略写的可能添加更多姓名。不同体例的消歧义规则可能不同，例如 [APA: Citing Authors With the Same Surname](https://apastyle.apa.org/style-grammar-guidelines/citations/basic-principles/citing-authors-same-surname) 只添加缩写，不展开为全写。
+有的体例要求区分同姓不同名的作者以消除歧义，所以需要添加名，或者将名的缩写展开为全写，比如 `Doe -> Doe, J; Doe, R -> Doe, Jane; Doe Jack`。使用“et al.”略写的可能添加更多姓名。不同体例的消歧义规则可能有差异，例如 [APA: Citing Authors With the Same Surname](https://apastyle.apa.org/style-grammar-guidelines/citations/basic-principles/citing-authors-same-surname) 只添加缩写，不展开为全写。
 
 国标中没有明确规定，但是 10.2.1 节的描述体现了消歧义的原则：“倘若只标注著者姓氏无法识别该人名时，可标注著者姓名，例如中国人、韩国人、日本人用汉字书写的姓名”。
 
