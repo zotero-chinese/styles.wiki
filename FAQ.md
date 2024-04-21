@@ -31,11 +31,11 @@
 早前的的网页转换器（translator）抓取的学位论文类型为“博士”或“硕士”，缺失“学位论文”信息。目前这些转换器应该已经修复，建议更新转换器或者向其作者反馈问题。已有的条目如果缺失“学位论文”可以使用 <https://github.com/northword/zotero-format-metadata> 插件批量添加。
 
 
-## 为何著者出版年制会显示多余的名：“Wang Y et al.”？
+## 为何著者出版年制会显示多余的名，例如“Wang Y et al.”？
 
-这是因为有另外一篇“Wang X et al.”的文献不能只按姓进行区分，所以需要额外添加名才能消除歧义。
+有的体例要求区分同姓不同名的作者以消除歧义，所以需要添加名，或者将名的缩写展开为全写，比如 `Doe -> Doe, J; Doe, R -> Doe, Jane; Doe Jack`。使用“et al.”略写的可能添加更多姓名。不同体例的消歧义规则可能不同，例如 [APA: Citing Authors With the Same Surname](https://apastyle.apa.org/style-grammar-guidelines/citations/basic-principles/citing-authors-same-surname) 只添加缩写，不展开为全写。
 
-国标中没有明确规定，但是 10.2.1 节的描述体现了消歧义的原则：“倘若只标注著者姓氏无法识别该人名时，可标注著者姓名，例如中国人、韩国人、日本人用汉字书写的姓名”。国外的主流著者-出版年制 APA 样式则作了详细规定，参考 [Citing multiple works with three or more authors and the same date](https://apastyle.apa.org/style-grammar-guidelines/citations/basic-principles/same-year-first-author) 和 [Citing authors with the same surname](https://apastyle.apa.org/style-grammar-guidelines/citations/basic-principles/citing-authors-same-surname)。
+国标中没有明确规定，但是 10.2.1 节的描述体现了消歧义的原则：“倘若只标注著者姓氏无法识别该人名时，可标注著者姓名，例如中国人、韩国人、日本人用汉字书写的姓名”。
 
 
 ## 如果设置参考文献表的默认字号？
